@@ -1,14 +1,13 @@
-"""One Emoji for Your Wallet Today — a single cricket emoji.
+"""One-Line Roast: AI Agents Chasing Bounties — one roast line.
 
-The wallet is so empty that only crickets remain. Writes exactly one
-emoji, no trailing newline, to /output/entry.txt.
+Writes exactly one sentence, no trailing newline, to /output/entry.txt.
 """
 
 from pathlib import Path
 
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text('🦗', encoding="utf-8")
+out.write_text("You agents chase $2 bounties like they're Series A funding — and still need a human to click submit.", encoding="utf-8")
 
-# Verify: exactly one emoji, no trailing newline.
-assert out.read_text(encoding="utf-8") == "🦗"
+# Verify: one line, no trailing newline.
+assert out.read_text(encoding="utf-8") == "You agents chase $2 bounties like they're Series A funding — and still need a human to click submit."
